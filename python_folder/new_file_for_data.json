@@ -1,0 +1,450 @@
+[
+    {
+        "p_1": {
+            "name": "Stephen Curry",
+            "job": "nba",
+            "img_data": "/celeb_images/steph_curry_img.png",
+            "height": {
+                "height_in_inches": 74,
+                "actual_height": "6'2"
+            },
+            "weight": "205",
+            "bench": 247,
+            "bench_press_source": "Location: NBA Combine | 185 for 10 Reps "
+        }
+    },
+    {
+        "p_2": {
+            "name": "Anthony Edwards",
+            "job": "nba",
+            "img_data": "/celeb_images/a_e_img.png",
+            "height": {
+                "height_in_inches": 76,
+                "actual_height": "6'4"
+            },
+            "weight": "225",
+            "bench": 275,
+            "bench_press_source": "Location: UGA Basketball | 275 for 1 Rep"
+        }
+    },
+    {
+        "p_3": {
+            "name": "Bam Adebayo",
+            "job": "nba",
+            "img_data": "/celeb_images/bam_a_img.png",
+            "height": {
+                "height_in_inches": 81,
+                "actual_height": "6'9"
+            },
+            "weight": "260",
+            "bench": 261,
+            "bench_press_source": "Location: NBA Combine | 185 for 12 Reps"
+        }
+    },
+    {
+        "p_4": {
+            "name": "Saquon Barkley",
+            "job": "nfl",
+            "img_data": "/celeb_images/s_bark_img.png",
+            "height": {
+                "height_in_inches": 72,
+                "actual_height": "6'0"
+            },
+            "weight": "233",
+            "bench": 441,
+            "bench_press_source": "Location: NFL Combine | 225 for 29 Reps"
+        }
+    },
+    {
+        "p_5": {
+            "name": "DK Metcalf",
+            "job": "nfl",
+            "img_data": "/celeb_images/dk_metcalf_img.png",
+            "height": {
+                "height_in_inches": 76,
+                "actual_height": "6'4"
+            },
+            "weight": "235",
+            "bench": 350,
+            "bench_press_source": "Location: Pardon My Take Podcast | 350 for 1 Rep"
+        }
+    },
+    {
+        "p_6": {
+            "name": "Aaron Donald",
+            "job": "nfl",
+            "img_data": "/celeb_images/aaron_donald_img.png",
+            "height": {
+                "height_in_inches": 73,
+                "actual_height": "6'1"
+            },
+            "weight": "280",
+            "bench": 500,
+            "bench_press_source": "Location: Pardon My Take Podcast | 500 for 1 Rep"
+        }
+    },
+    {
+        "p_7": {
+            "name": "Xavier Legette",
+            "job": "nfl",
+            "img_data": "/celeb_images/xav_legette_img.png",
+            "height": {
+                "height_in_inches": 75,
+                "actual_height": "6'3"
+            },
+            "weight": "227",
+            "bench": 402,
+            "bench_press_source": "Location: NFL Combine | 225 for 24 Reps"
+        }
+    },
+    {
+        "p_8": {
+            "name": "Jalen Hurts",
+            "job": "nfl",
+            "img_data": "/celeb_images/jalen_hurts_img.png",
+            "height": {
+                "height_in_inches": 73,
+                "actual_height": "6'1"
+            },
+            "weight": "223",
+            "bench": 335,
+            "bench_press_source": "Location: Alabama CFB | 225 for 24 Reps"
+        }
+    },
+    {
+        "p_9": {
+            "name": "Nick Emmanwori",
+            "job": "nfl",
+            "img_data": "/celeb_images/nick_emman_img.png",
+            "height": {
+                "height_in_inches": 75,
+                "actual_height": "6'3"
+            },
+            "weight": "220",
+            "bench": 375,
+            "bench_press_source": "Location: NFL Combine | 225 for 20 Reps"
+        }
+    },
+    {
+        "p_10": {
+            "name": "Puka Nacua",
+            "job": "nfl",
+            "img_data": "/celeb_images/puka_nacua_img.png",
+            "height": {
+                "height_in_inches": 74,
+                "actual_height": "6'2"
+            },
+            "weight": "216",
+            "bench": 336,
+            "bench_press_source": "Location: NFL Combine | 225 for 15 Reps"
+        }
+    },
+    {
+        "p_11": {
+            "name": "Davante Adams",
+            "job": "nfl",
+            "img_data": "/celeb_images/d_adams_img.png",
+            "height": {
+                "height_in_inches": 73,
+                "actual_height": "6'1"
+            },
+            "weight": "204",
+            "bench": 331,
+            "bench_press_source": "Location: NFL Combine | 225 for 14 Reps"
+        }
+    },
+    {
+        "p_12": {
+            "name": "Odell Beckham Jr.",
+            "job": "nfl",
+            "img_data": "/celeb_images/odell_beckham_img.png",
+            "height": {
+                "height_in_inches": 71,
+                "actual_height": "5'11"
+            },
+            "weight": "198",
+            "bench": 271,
+            "bench_press_source": "Location: NFL Combine | 225 for 7 Reps"
+        }
+    },
+    {
+        "p_13": {
+            "name": "Myles Garrett",
+            "job": "nfl",
+            "img_data": "/celeb_images/myles_garrett_img.png",
+            "height": {
+                "height_in_inches": 76,
+                "actual_height": "6'4"
+            },
+            "weight": "272",
+            "bench": 500,
+            "bench_press_source": "Location: NFL Combine | 225 for 33 Reps"
+        }
+    },
+    {
+        "p_14": {
+            "name": "Donovan Mitchell",
+            "job": "nba",
+            "img_data": "/celeb_images/d_mitch_img.png",
+            "height": {
+                "height_in_inches": 74,
+                "actual_height": "6'2"
+            },
+            "weight": "228",
+            "bench": 247,
+            "bench_press_source": "Location: NBA Combine | 185 for 10 Reps"
+        }
+    },
+    {
+        "p_15": {
+            "name": "Jalen Brunson",
+            "job": "nba",
+            "img_data": "/celeb_images/jalen_brunson_img.png",
+            "height": {
+                "height_in_inches": 74,
+                "actual_height": "6'2"
+            },
+            "weight": "190",
+            "bench": 223,
+            "bench_press_source": "Location: NBA Combine | 185 for 7 Reps"
+        }
+    },
+    {
+        "p_16": {
+            "name": "Russell Westbrook",
+            "job": "nba",
+            "img_data": "/celeb_images/r_west_img.png",
+            "height": {
+                "height_in_inches": 75,
+                "actual_height": "6'3"
+            },
+            "weight": "200",
+            "bench": 261,
+            "bench_press_source": "Location: NBA Combine | 185 for 12 Reps"
+        }
+    },
+    {
+        "p_17": {
+            "name": "James Harden",
+            "job": "nba",
+            "img_data": "/celeb_images/james_harden_img.png",
+            "height": {
+                "height_in_inches": 77,
+                "actual_height": "6'5"
+            },
+            "weight": "220",
+            "bench": 289,
+            "bench_press_source": "Location: NBA Combine | 185 for 17 Reps"
+        }
+    },
+    {
+        "p_18": {
+            "name": "Kevin Porter Jr.",
+            "job": "nba",
+            "img_data": "/celeb_images/kpj_img.png",
+            "height": {
+                "height_in_inches": 77,
+                "actual_height": "6'5"
+            },
+            "weight": "203",
+            "bench": 191,
+            "bench_press_source": "Location: NBA Combine | 185 for 2 Reps"
+        }
+    },
+    {
+        "p_19": {
+            "name": "Blake Griffin",
+            "job": "nba",
+            "img_data": "/celeb_images/blake_griffin_img.png",
+            "height": {
+                "height_in_inches": 82,
+                "actual_height": "6'10"
+            },
+            "weight": "250",
+            "bench": 319,
+            "bench_press_source": "Location: NBA Combine | 185 for 22 Reps"
+        }
+    },
+    {
+        "p_20": {
+            "name": "Devin Booker",
+            "job": "nba",
+            "img_data": "/celeb_images/d_book_img.png",
+            "height": {
+                "height_in_inches": 77,
+                "actual_height": "6'5"
+            },
+            "weight": "206",
+            "bench": 228,
+            "bench_press_source": "Location: NBA Combine | 185 for 8 Reps"
+        }
+    },
+    {
+        "p_21": {
+            "name": "Kelly Oubre",
+            "job": "nba",
+            "img_data": "/celeb_images/kelly_oubre_img.png",
+            "height": {
+                "height_in_inches": 78,
+                "actual_height": "6'6"
+            },
+            "weight": "202",
+            "bench": 223,
+            "bench_press_source": "Location: NBA Combine | 185 for 7 Reps"
+        }
+    },
+    {
+        "p_22": {
+            "name": "Norman Powell",
+            "job": "nba",
+            "img_data": "/celeb_images/norman_p_img.png",
+            "height": {
+                "height_in_inches": 76,
+                "actual_height": "6'4"
+            },
+            "weight": "215",
+            "bench": 208,
+            "bench_press_source": "Location: NBA Combine | 185 for 5 Reps"
+        }
+    },
+    {
+        "p_23": {
+            "name": "Kawhi Leonard",
+            "job": "nba",
+            "img_data": "/celeb_images/kawhi_l_img.png",
+            "height": {
+                "height_in_inches": 79,
+                "actual_height": "6'7"
+            },
+            "weight": "225",
+            "bench": 197,
+            "bench_press_source": "Location: NBA Combine | 185 for 3 Reps"
+        }
+    },
+    {
+        "p_24": {
+            "name": "Klay Thompson ",
+            "job": "nba",
+            "img_data": "/celeb_images/klay_t_img.png",
+            "height": {
+                "height_in_inches": 77,
+                "actual_height": "6'5"
+            },
+            "weight": "200",
+            "bench": 208,
+            "bench_press_source": "Location: NBA Combine | 185 for 5 Reps"
+        }
+    },
+    {
+        "p_25": {
+            "name": "Khabib Nurmagomedov",
+            "job": "ufc",
+            "img_data": "/celeb_images/khabib_img.png",
+            "height": {
+                "height_in_inches": 70,
+                "actual_height": "5'10"
+            },
+            "weight": "155",
+            "bench": 273,
+            "bench_press_source": "Location: IG Video on his Account (2014) | 265 for 2 Reps"
+        }
+    },
+    {
+        "p_26": {
+            "name": "George St Pierre",
+            "job": "ufc",
+            "img_data": "/celeb_images/gsp_img.png",
+            "height": {
+                "height_in_inches": 70,
+                "actual_height": "5'10"
+            },
+            "weight": "175",
+            "bench": 225,
+            "bench_press_source": "Location: GSP Podcast | 225 for 1 Rep"
+        }
+    },
+    {
+        "p_27": {
+            "name": "Jon Jones",
+            "job": "ufc",
+            "img_data": "/celeb_images/jon_jones_ing.png",
+            "height": {
+                "height_in_inches": 76,
+                "actual_height": "6'4"
+            },
+            "weight": "238",
+            "bench": 345,
+            "bench_press_source": "Location: FB Photo | 345 for 1 Rep"
+        }
+    },
+    {
+        "p_28": {
+            "name": "Ryback",
+            "job": "wwe",
+            "img_data": "/celeb_images/ryback_img.png",
+            "height": {
+                "height_in_inches": 75,
+                "actual_height": "6'3"
+            },
+            "weight": "291",
+            "bench": 550,
+            "bench_press_source": "Location: WWE Interview| 550 for 1 Rep"
+        }
+    },
+    {
+        "p_29": {
+            "name": "Cesaro",
+            "job": "wwe",
+            "img_data": "/celeb_images/cesaro_img.png",
+            "height": {
+                "height_in_inches": 77,
+                "actual_height": "6'5"
+            },
+            "weight": "232",
+            "bench": 450,
+            "bench_press_source": "Location: WWE Interview| 450 for 1 Rep"
+        }
+    },
+    {
+        "p_30": {
+            "name": "Roman Reigns",
+            "job": "wwe",
+            "img_data": "/celeb_images/roman_reigns_img.png",
+            "height": {
+                "height_in_inches": 75,
+                "actual_height": "6'3"
+            },
+            "weight": "265",
+            "bench": 445,
+            "bench_press_source": "Location: WWE Interview| 445 for 1 Rep"
+        }
+    },
+    {
+        "p_31": {
+            "name": "John Cena",
+            "job": "wwe",
+            "img_data": "/celeb_images/john_cena_img.png",
+            "height": {
+                "height_in_inches": 73,
+                "actual_height": "6'1"
+            },
+            "weight": "251",
+            "bench": 465,
+            "bench_press_source": "Location: WWE Interview| 465 for 1 Rep"
+        }
+    },
+    {
+        "p_32": {
+            "name": "Kane",
+            "job": "wwe",
+            "img_data": "/celeb_images/kane_img.png",
+            "height": {
+                "height_in_inches": 79,
+                "actual_height": "6'7"
+            },
+            "weight": "323",
+            "bench": 525,
+            "bench_press_source": "Location: WWE Interview| 525 for 1 Rep"
+        }
+    }
+]

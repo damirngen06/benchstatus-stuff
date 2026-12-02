@@ -1,0 +1,1113 @@
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow-y: scroll;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+@keyframes hello_world {
+
+from{left: 5%;}
+
+to{left: 50%}
+
+}
+
+@keyframes change_bg {
+
+from{background-color: black;}
+
+to{background-color: darkred}
+
+}
+
+
+@media screen and (max-width:450px){
+    div.top_header_on_page{
+        background-color: darkred;
+        border: solid 3px white;
+        width: clamp(85%, 88%, 92%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 3vw;
+        box-shadow: 0 0 5px 5px darkred;
+        margin-bottom: 50px;
+    }
+
+    div.top_header_on_page > p{
+        background-color: black;
+        color: white;
+        font-size: clamp(4vw, 5vw, 5.5vw);
+        text-align: center;
+        width: 95%;
+        padding: 15px
+    }
+
+    div.top_header_on_page > p > span#td{
+        background-color: darkred;
+        box-shadow: 0 0 5px 5px darkred;
+        display: block;
+        padding: 3px;
+        margin-top: 20px;
+    }
+
+    div.top_header_on_page > p > span#height_instructions{
+        background-color: darkred;
+        border: solid 3px white;
+        box-shadow: 0 0 1px 1px white;
+        padding: 3px;
+        display: block;
+    }
+
+    
+    div.top_header_on_page > p > span#see_here{
+        background-color: darkred;
+        color: white;
+        padding: 5px;
+        border: solid 3px white;
+        display: block;
+        margin-top: 25px;
+        animation: change_bg 2s infinite
+    }
+
+    div.div_to_show_calculation{
+        position: fixed;
+        background-color: white;
+        border: solid 5px darkred;
+        top: 0;
+        left: 0;
+        box-shadow: 0 0 10px 10px black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5px;
+    }
+
+    div.div_to_show_calculation > p.actual_text{
+        color: darkred;
+        font-size: .6rem;
+        text-align: center;
+        margin-top: 30px;
+        padding: 3px;
+    }
+
+    div.div_to_show_calculation > div.close_box{
+        background-color: black;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 50px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    div.close_box > p{
+        color: white;
+        font-size: .75rem;
+        font-weight: bold;
+    }
+
+
+    div.create_box_for_input{
+        background-color: darkred;
+        height: auto;
+        width: clamp(85%, 88%, 92%);
+        border: solid 3px white;
+        box-shadow: 0 0 5px 5px darkred;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: clamp(2vw, 3vw, 4vw);
+    }
+
+    div.create_box_for_input > p{
+        padding: clamp(2vw, 4vw, 6vw);
+        background-color: black;
+        color: white;
+        font-size: clamp(4.5vw, 5vw, 5.5vw);
+        text-align: center;
+        border-radius:10px;
+        width: 70%;
+    }
+
+
+    div.create_box_for_input > p > span{
+        display: block;
+    }
+
+    div.create_box_for_input > p > span > input{
+        font-size: clamp(4.5vw, 5vw, 5.5vw);
+        color: darkred;
+        margin-top: 30px;
+        border-radius: 10px;
+        width: 50%;
+        text-align: center;
+    }
+
+    div.create_box_for_input > button{
+        background-color: black;
+        border: solid 3px white;
+        width: clamp(80%, 85%, 88%);
+        height: 100px;
+        margin-bottom: 25px;
+        border-radius: 20px;
+        box-shadow: 0 0 10px 10px black;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: clamp(1vw, 3vw, 5vw);
+    }
+
+    div.create_box_for_input > button > p{
+        text-align: center;
+        font-size: clamp(1.3rem, 1.5rem, 1.7rem);
+        color: darkred;
+        font-weight: bold;
+    }
+
+    div.bad_input_div{
+        position: absolute;
+        padding: 10px;
+        background-color: black;
+        width: 80%;
+        top: 100vh;
+        box-shadow: 0 0 10px 10px red;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: hello_world 3s infinite
+    }
+
+    div.bad_input_div > p{
+        text-align: center;
+        color: darkred;
+        font-size: 2rem;
+        font-weight: bold;
+    }
+
+    div.create_box_for_user_with_data{
+        background-color: black;
+        height: auto;
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 0 5px 5px darkred;
+        margin-top: 50px;
+        gap: 10px;
+        padding: clamp(2.5vw, 3vw, 3.5vw);
+    }
+
+
+    div.user_msg_div{
+        background-color: white;
+        margin-top: 10px;
+        width: auto;
+        height: auto;
+        padding: clamp(.5vw, 1vw, 1.25vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        border-radius: 5px;
+        box-shadow: 0 0 3px 3px red;
+    }
+
+    div.user_msg_div > p.user_msg{
+        font-weight: bolder;
+        text-align: center;
+        background-color: black;
+        color: white;
+        padding: clamp(.5vw, 1vw, 1.25vw);
+        border-radius: 10px;
+        font-size: clamp(4.5vw, 5vw, 5.5vw);
+    }
+
+    div.user_msg_div > div.row_div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        flex-flow: row wrap;
+    }
+
+    div.user_msg_div > div.row_div > div.div_with_stats{
+        background-color: black;
+        border-radius: 10px;
+        height: auto;
+        border: solid 6px darkred;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 1 1 50px;
+    }
+
+    div.user_msg_div > div.row_div > div.div_with_stats > p{
+        font-size: clamp(4.5vw, 5vw, 5.5vw);
+        color: white;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    div.create_box_for_user_with_data > p.stat_display_msg{
+        font-size: 5.75vw;
+        width: auto;
+        padding: 6px;
+        color: white;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    div.main_box_to_hold_cards{
+        margin-top: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: white;
+        width: 80%;
+        height: auto;
+        padding: clamp(5vw, 7vw, 9vw);
+        margin-bottom: 50px;
+        box-shadow: 0 0 5px 5px darkred;
+    }
+
+    div.main_box_to_hold_cards > p.sport_type{
+        box-shadow: 0 0 3px 3px darkred;
+        font-size: clamp(3vw, 4vw, 5vw);
+        font-weight: bold;
+        color: black;
+        width: clamp(45%, 50%, 55%);
+        text-align: center;
+    }
+
+
+    div.main_box_to_hold_cards > div.grid_to_hold_celeb_players{
+        display: grid;
+        grid-template-columns: 65%;
+        gap: 3px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    div.grid_to_hold_celeb_players > div.each_celeb_or_player{
+        display: grid;
+        grid-template-columns: auto auto;
+        column-gap: 10px;
+        background-color: black;
+        border: solid 5px darkred;
+        border-radius: 40px;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        padding: clamp(9vh, 9.5vh, 10vh);
+        margin-bottom: 5px;
+    }
+
+    /* need another box to hold evertything */
+
+    div.sep_box_for_all{
+        padding: clamp(1vw, 1.5vw, 2vw);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+        
+    div.sep_box_for_all:first-child{
+        grid-column: 1/ span 2;
+    }
+
+    div.sep_box_for_all:last-child{
+        grid-column: 1/ span 2;
+    }
+
+    div.sep_box_for_all > img.p_image{
+        box-shadow: 0 0 5px 5px darkred;
+        border-radius: 40px;
+        padding: 10px;
+        width: clamp(175px, 200px, 225px);
+        height: clamp(175px, 200px, 225px);
+    }
+   
+    div.sep_box_for_all > p {
+        background-color: white;
+        border-radius: 15px;
+        color: black;
+        font-size: clamp(3vw, 4vw, 5vw);
+        text-align: center;
+        box-shadow: 0 0 8px 8px darkred;
+        padding: clamp(3vw, 5vw, 7vw);
+    }
+
+    div.sep_box_for_all > p > span#bench_diff{
+        font-size: clamp(5.5vw, 6.5vw, 7.6vw);
+        text-align: center;
+        color: darkred;
+        font-weight: bold;
+    }
+
+    div.sep_box_for_all > p > span#color_header{
+        background-color: darkred;
+        color: white;
+        padding: clamp(.3vw, .6vw, .9vw);
+        display: block;
+    }
+
+    div.enter_new_bench{
+        background-color: darkred;
+        position: fixed;
+        right: 10%;
+        top: 10vh;
+        padding: clamp(.5vw, .75vw, 1vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 0 5px 5px darkred;
+ 
+    }
+
+    div.enter_new_bench p{
+        font-size: clamp(.5rem, .75rem, 1rem);
+        color: white;
+        font-weight: bold;
+    }
+
+}
+
+
+@media screen and (min-width:450px){
+
+        div.top_header_on_page{
+        background-color: darkred;
+        border: solid 3px white;
+        width: clamp(80%, 85%, 90%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: clamp(.5vw, 1vw, 1.25vw);
+        box-shadow: 0 0 5px 5px darkred;
+        margin-bottom: 50px;
+    }
+
+    div.top_header_on_page > p{
+        background-color: black;
+        color: white;
+        font-size: clamp(1.5vw, 2.5vw, 3.5vw);
+        text-align: center;
+        width: 90%;
+        padding: clamp(1vh, 2vh, 3vh)
+    }
+
+    div.top_header_on_page > p > span#td{
+        background-color: darkred;
+        box-shadow: 0 0 5px 5px darkred;
+        display: block;
+        padding: 3px;
+        margin-top: 20px;
+    }
+
+    div.top_header_on_page > p > span#height_instructions{
+        background-color: darkred;
+        border: solid 3px white;
+        box-shadow: 0 0 1px 1px white;
+        padding: 3px;
+        display: block;
+    }
+
+    
+    div.top_header_on_page > p > span#see_here{
+        background-color: darkred;
+        color: white;
+        padding: 5px;
+        border: solid 3px white;
+        display: block;
+        margin-top: 25px;
+        animation: change_bg 2s infinite
+    }
+
+    div.div_to_show_calculation{
+        position: fixed;
+        background-color: white;
+        border: solid 5px darkred;
+        top: 0;
+        left: 0;
+        box-shadow: 0 0 10px 10px black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5px;
+    }
+
+    div.div_to_show_calculation > p.actual_text{
+        color: darkred;
+        font-size: .6rem;
+        text-align: center;
+        margin-top: 30px;
+        padding: 3px;
+    }
+
+    div.div_to_show_calculation > div.close_box{
+        background-color: black;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 50px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    div.close_box > p{
+        color: white;
+        font-size: .75rem;
+        font-weight: bold;
+    }
+
+
+    div.create_box_for_input{
+        background-color: darkred;
+        height: auto;
+        width: clamp(80%, 85%, 90%);
+        border: solid 3px white;
+        box-shadow: 0 0 5px 5px darkred;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: clamp(1vw, 1.25vw, 1.5vw);
+    }
+
+    div.create_box_for_input > p{
+        padding: clamp(1vw, 1.25vw, 1.5vw);
+        background-color: black;
+        color: white;
+        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        text-align: center;
+        border-radius:10px;
+        width: 70%;
+    }
+
+
+    div.create_box_for_input > p > span{
+        display: block;
+    }
+
+    div.create_box_for_input > p > span > input{
+        font-size: clamp(1rem, 1.25rem, 1.5rem);
+        color: darkred;
+        margin-top: 30px;
+        border-radius: 10px;
+        width: 50%;
+        text-align: center;
+    }
+
+    div.create_box_for_input > button{
+        background-color: black;
+        border: solid 3px white;
+        width: clamp(80%, 85%, 88%);
+        height: 100px;
+        margin-bottom: 25px;
+        border-radius: 20px;
+        box-shadow: 0 0 10px 10px black;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: clamp(1vw, 3vw, 5vw);
+    }
+
+    div.create_box_for_input > button > p{
+        text-align: center;
+        font-size: clamp(1.5rem, 2rem, 2.5rem);
+        color: darkred;
+        font-weight: bold;
+    }
+
+    div.bad_input_div{
+        position: absolute;
+        padding: 10px;
+        background-color: black;
+        width: 80%;
+        top: 50vh;
+        box-shadow: 0 0 10px 10px red;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: hello_world 3s infinite
+    }
+
+    div.bad_input_div > p{
+        text-align: center;
+        color: darkred;
+        font-size: 2rem;
+        font-weight: bold;
+    }
+
+    div.create_box_for_user_with_data{
+        background-color: black;
+        height: auto;
+        width: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 0 5px 5px darkred;
+        margin-top: 50px;
+        gap: 10px;
+        padding: clamp(2.5vw, 3vw, 3.5vw);
+    }
+
+
+    div.user_msg_div{
+        background-color: white;
+        margin-top: 10px;
+        width: auto;
+        height: auto;
+        padding: clamp(.5vw, 1vw, 1.25vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        border-radius: 5px;
+        box-shadow: 0 0 3px 3px red;
+    }
+
+    div.user_msg_div > p.user_msg{
+        font-weight: bolder;
+        text-align: center;
+        background-color: black;
+        padding: clamp(.75vw, 1vw, 1.25vw);
+        border-radius: 10px;
+        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        color: white;
+    }
+
+    div.user_msg_div > div.row_div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        flex-flow: row wrap;
+    }
+
+    div.user_msg_div > div.row_div > div.div_with_stats{
+        background-color: black;
+        border-radius: 10px;
+        height: auto;
+        border: solid 6px darkred;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 1 1 50px;
+    }
+
+    div.user_msg_div > div.row_div > div.div_with_stats > p{
+        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        padding: clamp(.75vw, 1vw, 1.25vw);
+        color: white;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    div.create_box_for_user_with_data > p.stat_display_msg{
+        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        width: auto;
+        padding: 6px;
+        color: white;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    div.main_box_to_hold_cards{
+        margin-top: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: white;
+        width: auto;
+        height: auto;
+        padding: clamp(.75vw, 1vw, 1.25vw);
+        margin-bottom: 50px;
+        box-shadow: 0 0 10px 10px darkred;
+    }
+
+    div.main_box_to_hold_cards > p.sport_type{
+        box-shadow: 0 0 3px 3px darkred;
+        font-size: clamp(.75rem, 1rem, 1.25rem);
+        font-weight: bold;
+        color: black;
+        width: clamp(45%, 50%, 55%);
+        text-align: center;
+    }
+
+
+    div.main_box_to_hold_cards > div.grid_to_hold_celeb_players{
+        display: grid;
+        grid-template-columns: auto;
+        gap: 3px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    div.grid_to_hold_celeb_players > div.each_celeb_or_player{
+        display: grid;
+        grid-template-columns: auto auto;
+        column-gap: 10px;
+        background-color: black;
+        border: solid 5px darkred;
+        border-radius: 40px;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        padding: clamp(.75vw, 1vw, 1.25vw);
+        margin-bottom: 5px;
+    }
+
+    /* need another box to hold evertything */
+
+    div.sep_box_for_all{
+        padding: clamp(.75vw, 1vw, 1.25vw);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+        
+    div.sep_box_for_all:first-child{
+        grid-column: 1/ span 2;
+    }
+
+    div.sep_box_for_all:last-child{
+        grid-column: 1/ span 2;
+    }
+
+    div.sep_box_for_all > img.p_image{
+        box-shadow: 0 0 5px 5px darkred;
+        border-radius: 40px;
+        padding: 10px;
+        width: clamp(175px, 200px, 225px);
+        height: clamp(175px, 200px, 225px);
+    }
+   
+    div.sep_box_for_all > p {
+        background-color: white;
+        border-radius: 15px;
+        color: black;
+        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        text-align: center;
+        box-shadow: 0 0 8px 8px darkred;
+        padding: clamp(1.25vw, 1.5vw, 1.75vw);
+    }
+
+    div.sep_box_for_all > p > span#bench_diff{
+        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        text-align: center;
+        color: darkred;
+        font-weight: bold;
+    }
+
+    div.sep_box_for_all > p > span#color_header{
+        background-color: darkred;
+        color: white;
+        padding: clamp(.3vw, .6vw, .9vw);
+        display: block;
+    }
+
+    div.enter_new_bench{
+        background-color: darkred;
+        position: fixed;
+        right: 10%;
+        top: 10vh;
+        padding: clamp(.5vw, .75vw, 1vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 0 5px 5px white;
+    }
+
+    div.enter_new_bench p{
+        font-size: clamp(.75rem, 1rem, 1.25rem);
+        color: white;
+        font-weight: bold;
+    }
+}
+
+
+@media screen and (min-width:900px){
+
+        div.top_header_on_page{
+        background-color: darkred;
+        border: solid 3px white;
+        width: clamp(70%, 73%, 75%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 1vw;
+        box-shadow: 0 0 5px 5px darkred;
+        margin-bottom: 50px;
+    }
+
+    div.top_header_on_page > p{
+        background-color: black;
+        color: white;
+        font-size: clamp(1.5vw, 1.75vw, 2vw);
+        text-align: center;
+        width: 90%;
+        padding: 20px
+    }
+
+    div.top_header_on_page > p > span#td{
+        background-color: darkred;
+        box-shadow: 0 0 5px 5px darkred;
+        display: block;
+        padding: 3px;
+        margin-top: 20px;
+    }
+
+    div.top_header_on_page > p > span#height_instructions{
+        background-color: darkred;
+        border: solid 3px white;
+        box-shadow: 0 0 1px 1px white;
+        padding: 3px;
+        display: block;
+    }
+
+    
+    div.top_header_on_page > p > span#see_here{
+        background-color: darkred;
+        color: white;
+        padding: 5px;
+        border: solid 3px white;
+        display: block;
+        margin-top: 25px;
+        animation: change_bg 2s infinite
+    }
+
+    div.div_to_show_calculation{
+        position: fixed;
+        background-color: white;
+        border: solid 5px darkred;
+        top: 0;
+        left: 0;
+        box-shadow: 0 0 10px 10px black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5px;
+    }
+
+    div.div_to_show_calculation > p.actual_text{
+        color: darkred;
+        font-size: .6rem;
+        text-align: center;
+        margin-top: 30px;
+        padding: 3px;
+    }
+
+    div.div_to_show_calculation > div.close_box{
+        background-color: black;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 50px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    div.close_box > p{
+        color: white;
+        font-size: .7rem;
+        font-weight: bold;
+    }
+
+
+    div.create_box_for_input{
+        background-color: darkred;
+        height: auto;
+        width: clamp(70%, 73%, 75%);
+        border: solid 3px white;
+        box-shadow: 0 0 5px 5px darkred;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: clamp(.75vw, 1vw, 1.25vw);
+    }
+
+    div.create_box_for_input > p{
+        padding: clamp(2vw, 4vw, 6vw);
+        background-color: black;
+        color: white;
+        font-size: clamp(1.5vw, 1.75vw, 2vw);
+        text-align: center;
+        border-radius:10px;
+        width: 70%;
+    }
+
+
+    div.create_box_for_input > p > span{
+        display: block;
+    }
+
+    div.create_box_for_input > p > span > input{
+        font-size: clamp(1.5vw, 1.75vw, 2vw);
+        color: darkred;
+        margin-top: 30px;
+        border-radius: 10px;
+        width: 50%;
+        text-align: center;
+    }
+
+    div.create_box_for_input > button{
+        background-color: black;
+        border: solid 3px white;
+        width: clamp(80%, 85%, 88%);
+        height: 100px;
+        margin-bottom: 25px;
+        border-radius: 20px;
+        box-shadow: 0 0 10px 10px black;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: clamp(1vw, 3vw, 5vw);
+    }
+
+    div.create_box_for_input > button > p{
+        text-align: center;
+        font-size: clamp(1.5rem, 2rem, 2.5rem);
+        color: darkred;
+        font-weight: bold;
+    }
+
+    div.bad_input_div{
+        position: absolute;
+        padding: 10px;
+        background-color: black;
+        width: 80%;
+        top: 125vh;
+        box-shadow: 0 0 10px 10px red;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: hello_world 3s infinite
+    }
+
+    div.bad_input_div > p{
+        text-align: center;
+        color: darkred;
+        font-size: 2rem;
+        font-weight: bold;
+    }
+
+    div.create_box_for_user_with_data{
+        background-color: black;
+        height: auto;
+        width: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 0 5px 5px darkred;
+        margin-top: 50px;
+        gap: 10px;
+        padding: clamp(2.5vw, 3vw, 3.5vw);
+    }
+
+
+    div.user_msg_div{
+        background-color: white;
+        margin-top: 10px;
+        width: auto;
+        height: auto;
+        padding: clamp(.5vw, 1vw, 1.25vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        border-radius: 5px;
+        box-shadow: 0 0 3px 3px red;
+    }
+
+    div.user_msg_div > p.user_msg{
+        font-weight: bolder;
+        text-align: center;
+        background-color: black;
+        padding: clamp(.5vw, 1vw, 1.25vw);
+        border-radius: 10px;
+        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        color: white;
+    }
+
+    div.user_msg_div > div.row_div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        flex-flow: row wrap;
+    }
+
+    div.user_msg_div > div.row_div > div.div_with_stats{
+        background-color: black;
+        border-radius: 10px;
+        height: auto;
+        border: solid 6px darkred;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 1 1 50px;
+    }
+
+    div.user_msg_div > div.row_div > div.div_with_stats > p{
+        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        color: white;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    div.create_box_for_user_with_data > p.stat_display_msg{
+        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        width: auto;
+        padding: 6px;
+        color: white;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    div.main_box_to_hold_cards{
+        margin-top: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: white;
+        width: auto;
+        height: auto;
+        padding: clamp(.75vw, 1vw, 1.25vw);
+        margin-bottom: 50px;
+        box-shadow: 0 0 10px 10px darkred;
+    }
+
+    div.main_box_to_hold_cards > p.sport_type{
+        box-shadow: 0 0 3px 3px darkred;
+        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        font-weight: bold;
+        color: black;
+        width: clamp(45%, 50%, 55%);
+        text-align: center;
+    }
+
+
+    div.main_box_to_hold_cards > div.grid_to_hold_celeb_players{
+        display: grid;
+        grid-template-columns: auto;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    div.grid_to_hold_celeb_players > div.each_celeb_or_player{
+        display: grid;
+        grid-template-columns: auto auto;
+        column-gap: 10px;
+        background-color: black;
+        border: solid 5px darkred;
+        border-radius: 40px;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        padding: clamp(1.5vw, 1.75vw, 2vw);
+        margin-bottom: 5px;
+    }
+
+    /* need another box to hold evertything */
+
+    div.sep_box_for_all{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+        
+    div.sep_box_for_all:first-child{
+        grid-column: 1/ span 2;
+    }
+
+    div.sep_box_for_all:last-child{
+        grid-column: 1/ span 2;
+    }
+
+    div.sep_box_for_all > img.p_image{
+        box-shadow: 0 0 5px 5px darkred;
+        border-radius: 40px;
+        padding: 10px;
+        width: clamp(200px, 215px, 230px);
+        height: clamp(200px, 215px, 230px);
+    }
+   
+    div.sep_box_for_all > p {
+        background-color: white;
+        border-radius: 15px;
+        color: black;
+        font-size: clamp(1.25vw, 1.5vw, 1.75vw);
+        text-align: center;
+        box-shadow: 0 0 8px 8px darkred;
+        padding: clamp(1.5vw, 1.75vw, 2vw);
+    }
+
+    div.sep_box_for_all > p > span#bench_diff{
+        font-size: inherit;
+        text-align: center;
+        color: darkred;
+        font-weight: bold;
+    }
+
+    div.sep_box_for_all > p > span#color_header{
+        background-color: darkred;
+        color: white;
+        padding: clamp(.3vw, .6vw, .9vw);
+        display: block;
+    }
+
+    div.enter_new_bench{
+        background-color: darkred;
+        position: fixed;
+        right: 10%;
+        top: 10vh;
+        padding: clamp(.5vw, .75vw, 1vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    div.enter_new_bench p{
+        font-size: clamp(.75rem, 1rem, 1.25rem);
+        color: white;
+        font-weight: bold;
+    }
+}
+
+

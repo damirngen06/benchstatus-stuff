@@ -1,0 +1,7 @@
+Person,Job,celeb_image,height,weight,bench,conversion,# of reps,verfication
+Stephen Curry,nba,/celeb_images/steph_curry_img.png,62,205,185,Yes,10,Location: NBA Combine | 185 for 10 Reps 
+Anthony Edwards,nba,/celeb_images/a_e_img.png,64,225,275,No,N/A,Location: UGA Basketball | 270 for 1 Rep
+Bam Adebayo,nba,/celeb_images/bam_a_img.png,69,260,185,Yes,12,Location: NBA Combine | 185 for 12 Reps
+Saquon Barkley,nfl,/celeb_images/s_bark_img.png,60,233,225,Yes,29,Location: NFL Combine | 225 for 29 Reps
+DK Metcalf,nfl,/celeb_images/dk_metcalf_img.png,64,235,350,No,N/A,Location: Pardon My Take Podcast | 350 for 1 Rep
+Aaron Donald,nfl,/celeb_images/aaron_donald_img.png,61,280,500,No,N/A,Location: Pardon My Take Podcast | 500 for 1 Rep

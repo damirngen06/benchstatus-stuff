@@ -1,0 +1,33 @@
+Person,Job,celeb_image,height,weight,bench,conversion,# of reps,verfication
+Stephen Curry,nba,/celeb_images/steph_curry_img.png,62,205,185,Yes,10,Location: NBA Combine | 185 for 10 Reps 
+Anthony Edwards,nba,/celeb_images/a_e_img.png,64,225,275,No,N/A,Location: UGA Basketball | 275 for 1 Rep
+Bam Adebayo,nba,/celeb_images/bam_a_img.png,69,260,185,Yes,12,Location: NBA Combine | 185 for 12 Reps
+Saquon Barkley,nfl,/celeb_images/s_bark_img.png,60,233,225,Yes,29,Location: NFL Combine | 225 for 29 Reps
+DK Metcalf,nfl,/celeb_images/dk_metcalf_img.png,64,235,350,No,N/A,Location: Pardon My Take Podcast | 350 for 1 Rep
+Aaron Donald,nfl,/celeb_images/aaron_donald_img.png,61,280,500,No,N/A,Location: Pardon My Take Podcast | 500 for 1 Rep
+Xavier Legette,nfl,/celeb_images/xav_legette_img.png,63,227,225,Yes,24,Location: NFL Combine | 225 for 24 Reps
+Jalen Hurts,nfl,/celeb_images/jalen_hurts_img.png,61,223,335,No,N/A,Location: Alabama CFB | 225 for 24 Reps
+Nick Emmanwori,nfl,/celeb_images/nick_emman_img.png,63,220,225,Yes,20,Location: NFL Combine | 225 for 20 Reps
+Puka Nacua,nfl,/celeb_images/puka_nacua_img.png,62,216,225,Yes,15,Location: NFL Combine | 225 for 15 Reps
+Davante Adams,nfl,/celeb_images/d_adams_img.png,61,204,225,Yes,14,Location: NFL Combine | 225 for 14 Reps
+Odell Beckham Jr.,nfl,/celeb_images/odell_beckham_img.png,511,198,225,Yes,7,Location: NFL Combine | 225 for 7 Reps
+Myles Garrett,nfl,/celeb_images/myles_garrett_img.png,64,272,225,Yes,33,Location: NFL Combine | 225 for 33 Reps
+Donovan Mitchell,nba,/celeb_images/d_mitch_img.png,62,228,185,Yes,10,Location: NBA Combine | 185 for 10 Reps
+Jalen Brunson,nba,/celeb_images/jalen_brunson_img.png,62,190,185,Yes,7,Location: NBA Combine | 185 for 7 Reps
+Russell Westbrook,nba,/celeb_images/r_west_img.png,63,200,185,Yes,12,Location: NBA Combine | 185 for 12 Reps
+James Harden,nba,/celeb_images/james_harden_img.png,65,220,185,Yes,17,Location: NBA Combine | 185 for 17 Reps
+Kevin Porter Jr.,nba,/celeb_images/kpj_img.png,65,203,185,Yes,2,Location: NBA Combine | 185 for 2 Reps
+Blake Griffin,nba,/celeb_images/blake_griffin_img.png,610,250,185,Yes,22,Location: NBA Combine | 185 for 22 Reps
+Devin Booker,nba,/celeb_images/d_book_img.png,65,206,185,Yes,8,Location: NBA Combine | 185 for 8 Reps
+Kelly Oubre,nba,/celeb_images/kelly_oubre_img.png,66,202,185,Yes,7,Location: NBA Combine | 185 for 7 Reps
+Norman Powell,nba,/celeb_images/norman_p_img.png,64,215,185,Yes,5,Location: NBA Combine | 185 for 5 Reps
+Kawhi Leonard,nba,/celeb_images/kawhi_l_img.png,67,225,185,Yes,3,Location: NBA Combine | 185 for 3 Reps
+Klay Thompson ,nba,/celeb_images/klay_t_img.png,65,200,185,Yes,5,Location: NBA Combine | 185 for 5 Reps
+Khabib Nurmagomedov,ufc,/celeb_images/khabib_img.png,510,155,265,Yes,2,Location: IG Video on his Account (2014) | 265 for 2 Reps
+George St Pierre,ufc,/celeb_images/gsp_img.png,510,175,225,Yes,1,Location: GSP Podcast | 225 for 1 Rep
+Jon Jones,ufc,/celeb_images/jon_jones_ing.png,64,238,345,No,N/A,Location: FB Photo | 345 for 1 Rep
+Ryback,wwe,/celeb_images/ryback_img.png,63,291,550,No,N/A,Location: WWE Interview| 550 for 1 Rep
+Cesaro,wwe,/celeb_images/cesaro_img.png,65,232,450,No,N/A,Location: WWE Interview| 450 for 1 Rep
+Roman Reigns,wwe,/celeb_images/roman_reigns_img.png,63,265,445,No,N/A,Location: WWE Interview| 445 for 1 Rep
+John Cena,wwe,/celeb_images/john_cena_img.png,61,251,465,No,N/A,Location: WWE Interview| 465 for 1 Rep
+Kane,wwe,/celeb_images/kane_img.png,67,323,525,No,N/A,Location: WWE Interview| 525 for 1 Rep
