@@ -273,49 +273,47 @@ to{background-color: darkred}
     }
 
     div.main_box_to_hold_cards{
-        margin-top: 50px;
+        margin-top: 25px;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        background-color: white;
-        width: 80%;
+        width: 90%;
         height: auto;
         padding: clamp(5vw, 7vw, 9vw);
-        margin-bottom: 50px;
-        box-shadow: 0 0 5px 5px darkred;
+        margin-bottom: 25px;
     }
 
     div.main_box_to_hold_cards > p.sport_type{
         box-shadow: 0 0 3px 3px darkred;
-        font-size: clamp(3vw, 4vw, 5vw);
+        font-size: clamp(4vw, 5vw, 6vw);
         font-weight: bold;
-        color: black;
+        color: white;
         width: clamp(45%, 50%, 55%);
         text-align: center;
+        padding: clamp(1vw, 1.5vw, 1.75vw);
     }
 
 
     div.main_box_to_hold_cards > div.grid_to_hold_celeb_players{
         display: grid;
-        grid-template-columns: 65%;
-        gap: 3px;
+        grid-template-columns: 70%;
+        gap: 10px;
         justify-content: center;
         align-items: center;
     }
 
     div.grid_to_hold_celeb_players > div.each_celeb_or_player{
         display: grid;
-        grid-template-columns: auto auto;
+        grid-template-columns: auto auto auto;
         column-gap: 10px;
         background-color: black;
-        border: solid 5px darkred;
+        border: solid 1.5px darkred;
         border-radius: 40px;
         justify-content: center;
         align-items: center;
         color: white;
-        padding: clamp(9vh, 9.5vh, 10vh);
-        margin-bottom: 5px;
+        padding: 75px;
     }
 
     /* need another box to hold evertything */
@@ -327,35 +325,34 @@ to{background-color: darkred}
         align-items: center;
     }
 
-        
     div.sep_box_for_all:first-child{
         grid-column: 1/ span 2;
-    }
+    }  
 
     div.sep_box_for_all:last-child{
-        grid-column: 1/ span 2;
-    }
+        grid-column: 1/ span 3;
+    }  
 
     div.sep_box_for_all > img.p_image{
         box-shadow: 0 0 5px 5px darkred;
         border-radius: 40px;
         padding: 10px;
-        width: clamp(175px, 200px, 225px);
-        height: clamp(175px, 200px, 225px);
+        width: clamp(100px, 125px, 150px);
+        height: clamp(100px, 125px, 150px);
     }
    
     div.sep_box_for_all > p {
         background-color: white;
         border-radius: 15px;
         color: black;
-        font-size: clamp(3vw, 4vw, 5vw);
+        font-size: clamp(2.5vw, 2.75vw, 3vw);
         text-align: center;
         box-shadow: 0 0 8px 8px darkred;
-        padding: clamp(3vw, 5vw, 7vw);
+        padding: clamp(1vw, 2.5vw, 3.5vw);
     }
 
     div.sep_box_for_all > p > span#bench_diff{
-        font-size: clamp(5.5vw, 6.5vw, 7.6vw);
+        font-size: clamp(2vw, 2.25vw, 2.5vw);
         text-align: center;
         color: darkred;
         font-weight: bold;
@@ -372,7 +369,7 @@ to{background-color: darkred}
         background-color: darkred;
         position: fixed;
         right: 10%;
-        top: 10vh;
+        top: 2vh;
         padding: clamp(.5vw, .75vw, 1vw);
         display: flex;
         align-items: center;
@@ -637,24 +634,22 @@ to{background-color: darkred}
     }
 
     div.main_box_to_hold_cards{
-        margin-top: 50px;
+        margin-top: 25px;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        background-color: white;
         width: auto;
         height: auto;
         padding: clamp(.75vw, 1vw, 1.25vw);
-        margin-bottom: 50px;
-        box-shadow: 0 0 10px 10px darkred;
+        margin-bottom: 25px;
     }
 
     div.main_box_to_hold_cards > p.sport_type{
         box-shadow: 0 0 3px 3px darkred;
-        font-size: clamp(.75rem, 1rem, 1.25rem);
+        font-size: clamp(1.75rem, 2rem, 2.25rem);
         font-weight: bold;
-        color: black;
+        color: white;
         width: clamp(45%, 50%, 55%);
         text-align: center;
     }
@@ -663,7 +658,7 @@ to{background-color: darkred}
     div.main_box_to_hold_cards > div.grid_to_hold_celeb_players{
         display: grid;
         grid-template-columns: auto;
-        gap: 3px;
+        gap: 10px;
         justify-content: center;
         align-items: center;
     }
@@ -678,8 +673,7 @@ to{background-color: darkred}
         justify-content: center;
         align-items: center;
         color: white;
-        padding: clamp(.75vw, 1vw, 1.25vw);
-        margin-bottom: 5px;
+        padding: clamp(1.25vw, 1.5vw, 1.75vw);
     }
 
     /* need another box to hold evertything */
@@ -998,24 +992,22 @@ to{background-color: darkred}
     }
 
     div.main_box_to_hold_cards{
-        margin-top: 50px;
+        margin-top: 25px;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        background-color: white;
         width: auto;
         height: auto;
         padding: clamp(.75vw, 1vw, 1.25vw);
-        margin-bottom: 50px;
-        box-shadow: 0 0 10px 10px darkred;
+        margin-bottom: 25px;
     }
 
     div.main_box_to_hold_cards > p.sport_type{
         box-shadow: 0 0 3px 3px darkred;
-        font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+        font-size: clamp(2.5rem, 3.5rem, 4rem);
         font-weight: bold;
-        color: black;
+        color: white;
         width: clamp(45%, 50%, 55%);
         text-align: center;
     }
@@ -1039,8 +1031,7 @@ to{background-color: darkred}
         justify-content: center;
         align-items: center;
         color: white;
-        padding: clamp(1.5vw, 1.75vw, 2vw);
-        margin-bottom: 5px;
+        padding: clamp(2.5vw, 3vw, 3.5vw);
     }
 
     /* need another box to hold evertything */
