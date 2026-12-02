@@ -14,7 +14,7 @@ top_header_on_page_p_tag.innerHTML = "<br> Compare your max bench to top athlete
 
 top_header_on_page_p_tag.innerHTML += "Enter your bench, height, and weight below to find out who you might out-lift.<br><br>"
 
-top_header_on_page_p_tag.innerHTML += "If height: <b> 6'3 </b> ⬇️ <br> <br> <span id=height_instructions> Enter as 63 </span> <br>If height: <b> 5'10 </b> ⬇️ <br> <br><span id=height_instructions> Enter as 510 </span> <br> Quick Note: If 1RM isn't publicly available, a basic rep converter is used to get as close as possible. <span id=see_here> ⭐️ Methodlogy Here ⭐️ </span>"
+top_header_on_page_p_tag.innerHTML += "If height: <b> 6'3 </b> ⬇️ <br> <br> <span id=height_instructions> Enter as 63 </span> <br>If height: <b> 5'10 </b> ⬇️ <br> <br><span id=height_instructions> Enter as 510 </span> <br> Quick Note: If 1RM isn't publicly available, a basic rep converter is used to get as close as possible. <span id=see_here> ⭐️ Read Formula ⭐️ </span>"
 
 let get_methodlogy = $("#see_here")
 
