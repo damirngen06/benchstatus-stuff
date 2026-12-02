@@ -528,7 +528,7 @@ function query_database(list){
 
             let top_div_p = document.createElement("p")
 
-            top_div_p.innerHTML = `Total athletes: ${set_counter} <br> <br> Check a friend's bench 👆`
+            top_div_p.innerHTML = `Total athletes: ${set_counter} <br> <br> Tap to check a friend's bench 👆 <br> <br> More athletes will be added soon`
 
             top_div.appendChild(top_div_p)
 

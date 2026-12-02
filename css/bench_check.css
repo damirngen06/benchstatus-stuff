@@ -273,7 +273,7 @@ to{background-color: darkred}
     }
 
     div.main_box_to_hold_cards{
-        margin-top: 25px;
+        margin-top: 5px;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -281,7 +281,7 @@ to{background-color: darkred}
         width: 90%;
         height: auto;
         padding: clamp(5vw, 7vw, 9vw);
-        margin-bottom: 25px;
+        margin-bottom: 5px;
     }
 
     div.main_box_to_hold_cards > p.sport_type{
@@ -352,7 +352,7 @@ to{background-color: darkred}
     }
 
     div.sep_box_for_all > p > span#bench_diff{
-        font-size: clamp(2vw, 2.25vw, 2.5vw);
+        font-size: clamp(3vw, 3.5vw, 4vw);
         text-align: center;
         color: darkred;
         font-weight: bold;
@@ -368,13 +368,14 @@ to{background-color: darkred}
     div.enter_new_bench{
         background-color: darkred;
         position: fixed;
-        right: 10%;
+        right: 2.5%;
         top: 2vh;
         padding: clamp(.5vw, .75vw, 1vw);
         display: flex;
         align-items: center;
         justify-content: center;
         box-shadow: 0 0 5px 5px darkred;
+        border: solid 3px black;
  
     }
 
@@ -634,7 +635,7 @@ to{background-color: darkred}
     }
 
     div.main_box_to_hold_cards{
-        margin-top: 25px;
+        margin-top: 5px;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -642,7 +643,7 @@ to{background-color: darkred}
         width: auto;
         height: auto;
         padding: clamp(.75vw, 1vw, 1.25vw);
-        margin-bottom: 25px;
+        margin-bottom: 5px;
     }
 
     div.main_box_to_hold_cards > p.sport_type{
@@ -729,13 +730,14 @@ to{background-color: darkred}
     div.enter_new_bench{
         background-color: darkred;
         position: fixed;
-        right: 10%;
+        right: 2.5%;
         top: 10vh;
         padding: clamp(.5vw, .75vw, 1vw);
         display: flex;
         align-items: center;
         justify-content: center;
-        box-shadow: 0 0 5px 5px white;
+        box-shadow: 0 0 5px 5px darkred;
+        border: solid 3px black;
     }
 
     div.enter_new_bench p{
@@ -992,7 +994,7 @@ to{background-color: darkred}
     }
 
     div.main_box_to_hold_cards{
-        margin-top: 25px;
+        margin-top: 5px;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -1000,7 +1002,7 @@ to{background-color: darkred}
         width: auto;
         height: auto;
         padding: clamp(.75vw, 1vw, 1.25vw);
-        margin-bottom: 25px;
+        margin-bottom: 5px;
     }
 
     div.main_box_to_hold_cards > p.sport_type{
@@ -1086,12 +1088,14 @@ to{background-color: darkred}
     div.enter_new_bench{
         background-color: darkred;
         position: fixed;
-        right: 10%;
+        right: 2.5%;
         top: 10vh;
         padding: clamp(.5vw, .75vw, 1vw);
         display: flex;
         align-items: center;
         justify-content: center;
+        box-shadow: 0 0 5px 5px darkred;
+        border: solid 3px black;
     }
 
     div.enter_new_bench p{
