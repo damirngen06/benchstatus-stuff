@@ -528,13 +528,45 @@ function query_database(list){
 
             let top_div_p = document.createElement("p")
 
-            top_div_p.innerHTML = `Total athletes you out-bench: ${set_counter} <br> <br> Tap to check a friend's bench 👆 <br> <br> More athletes will be added soon`
+            top_div_p.innerHTML = `Total athletes you out-bench: ${set_counter} <br>`
 
             top_div.appendChild(top_div_p)
 
-            top_div_p.addEventListener("click", function(){
+            let each_btn_text = ["Enter a different bench", "Share site with friend"]
+
+            for (let each_counter = 0; each_counter < 2; each_counter++){
+                let each_btn = document.createElement("button")
+                each_btn.id = `btn_${each_counter}`
+                each_btn.className = "user_tap"
+                let each_btn_p_tag = document.createElement("p")
+                each_btn_p_tag.textContent = each_btn_text[each_counter]
+                each_btn.appendChild(each_btn_p_tag)
+                top_div.appendChild(each_btn)
+            }
+
+            let get_btn_1 = $("#btn_0")
+
+            get_btn_1[0].addEventListener("click", function(){
                 location.reload()
             })
+
+            let get_btn_2 = $("#btn_1")
+
+            get_btn_2[0].addEventListener("click", function(e){
+                let text = window.location.href
+
+                navigator.clipboard.writeText(text);
+
+                get_btn_2[0].style.backgroundColor = "red"
+
+                let get_btn_2_p_tag = $("#btn_1 p")
+
+                get_btn_2_p_tag[0].textContent = "Copied & ready to share"
+
+                get_btn_2_p_tag[0].style.color = "white"
+
+            })
+
         }, 500)
 
     }
