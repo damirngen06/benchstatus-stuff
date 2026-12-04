@@ -755,6 +755,7 @@ to{background-color: darkred}
         justify-content: center;
         box-shadow: 0 0 5px 5px darkred;
         border: solid 3px black;
+        gap: 10px;
     }
 
     div.enter_new_bench p{
@@ -1128,6 +1129,7 @@ to{background-color: darkred}
         justify-content: center;
         box-shadow: 0 0 5px 5px darkred;
         border: solid 3px black;
+        gap: 10px;
     }
 
     div.enter_new_bench p{
